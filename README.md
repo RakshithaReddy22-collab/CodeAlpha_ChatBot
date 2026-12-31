@@ -4,6 +4,8 @@ A Java chatbot with a Swing interface, built for the CodeAlpha Java Programming 
 
 <img width="532" height="431" alt="image" src="https://github.com/user-attachments/assets/19b5c8e8-ef18-4078-b7fe-53339c747cf3" />
 <img width="530" height="429" alt="image" src="https://github.com/user-attachments/assets/6ad7fc08-89ff-48a7-8bf7-b35ee33a93de" />
+<img width="530" height="428" alt="image" src="https://github.com/user-attachments/assets/0a3acbe8-0b74-4529-99e9-62822297388b" />
+
 
 
 
