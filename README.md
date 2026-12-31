@@ -3,7 +3,8 @@
 A Java chatbot with a Swing interface, built for the CodeAlpha Java Programming Internship (Task 3).
 
 <img width="532" height="431" alt="image" src="https://github.com/user-attachments/assets/19b5c8e8-ef18-4078-b7fe-53339c747cf3" />
-<img width="530" height="428" alt="image" src="https://github.com/user-attachments/assets/3785eea9-2d06-4f24-a4b8-1b0a0ea1e6a5" />
+<img width="530" height="429" alt="image" src="https://github.com/user-attachments/assets/6ad7fc08-89ff-48a7-8bf7-b35ee33a93de" />
+
 
 
 
